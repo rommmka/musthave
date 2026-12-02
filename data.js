@@ -27,6 +27,17 @@ window.APPS = [
     ]
   },
   {
+    name: "Rectangle", category: "Windows", logo: "rectangle.png", url: "https://rectangleapp.com/", free: true,
+    description: "Snap windows to halves, thirds and corners with keyboard shortcuts or by dragging (Pro is paid).",
+    alternatives: [
+      { name: "Window tiling", builtin: true, free: true, note: "Built into macOS since Sequoia: drag to edges or use Window ▸ Move & Resize." },
+      { name: "Loop", url: "https://github.com/MrKai77/Loop", free: true, note: "Open-source window manager driven by a radial menu." },
+      { name: "AeroSpace", url: "https://github.com/nikitabobko/AeroSpace", free: true, note: "i3-style tiling window manager for keyboard power users." },
+      { name: "Magnet", url: "https://magnet.crowdcafe.com/", free: false, note: "Simple, popular window snapping (paid)." },
+      { name: "Moom", url: "https://manytricks.com/moom/", free: false, note: "Flexible window layouts and saved arrangements (paid)." }
+    ]
+  },
+  {
     name: "Maccy", category: "Clipboard", logo: "maccy.png", url: "https://maccy.app/", free: true,
     description: "A lightweight, keyboard-first clipboard manager. Free from GitHub or Homebrew, paid on the App Store.",
     alternatives: [
@@ -79,6 +90,16 @@ window.APPS = [
       { name: "TrashMe", url: "https://www.jibapps.com/apps/trashme3/", free: false, note: "Uninstaller and cleaner with orphan search (paid)." },
       { name: "CleanMyMac", url: "https://macpaw.com/cleanmymac", free: false, note: "All-in-one Mac cleaning and maintenance suite (subscription)." },
       { name: "Hazel", url: "https://www.noodlesoft.com/", free: false, note: "Folder automation; its App Sweep cleans up after deleted apps (paid)." }
+    ]
+  },
+  {
+    name: "Stats", category: "System", logo: "stats.svg", url: "https://github.com/exelban/stats", free: true,
+    description: "Open-source system monitor in the menu bar: CPU, GPU, memory, disk, network, battery and sensors.",
+    alternatives: [
+      { name: "Activity Monitor", builtin: true, free: true, note: "macOS's built-in process and resource monitor." },
+      { name: "iStat Menus", url: "https://bjango.com/mac/istatmenus/", free: false, note: "The most detailed menu bar system monitor (paid)." },
+      { name: "TG Pro", url: "https://www.tunabellysoftware.com/tgpro/", free: false, note: "Temperatures, fans and battery health monitoring (paid)." },
+      { name: "Sensei", url: "https://cindori.com/sensei", free: false, note: "System monitor with disk, battery and cleanup tools (subscription)." }
     ]
   },
   {
@@ -155,6 +176,27 @@ window.APPS = [
       { name: "Sublime Text", url: "https://www.sublimetext.com/", free: false, note: "Fast, sophisticated text editor (paid, unlimited evaluation)." },
       { name: "Nova", url: "https://nova.app/", free: false, note: "Native Mac code editor by Panic (paid)." },
       { name: "Neovim", url: "https://neovim.io/", free: true, note: "Modern, extensible Vim for the terminal." }
+    ]
+  },
+  {
+    name: "Ghostty", category: "Terminal", logo: "ghostty.png", url: "https://ghostty.org/", free: true,
+    description: "Fast, native, GPU-accelerated terminal with sensible defaults and tabs and splits out of the box.",
+    alternatives: [
+      { name: "Terminal", builtin: true, free: true, note: "macOS's built-in terminal app." },
+      { name: "iTerm2", url: "https://iterm2.com/", free: true, note: "Feature-packed classic Mac terminal with split panes and profiles." },
+      { name: "Warp", url: "https://www.warp.dev/", free: true, note: "Modern terminal with blocks and AI assistance (paid tiers)." },
+      { name: "kitty", url: "https://sw.kovidgoyal.net/kitty/", free: true, note: "GPU-based terminal, scriptable and very fast." },
+      { name: "WezTerm", url: "https://wezterm.org/", free: true, note: "Cross-platform GPU terminal configured with Lua." }
+    ]
+  },
+  {
+    name: "Bitwarden", category: "Passwords", logo: "bitwarden.png", url: "https://bitwarden.com/download/", free: true,
+    description: "Open-source password manager with unlimited devices on the free plan.",
+    alternatives: [
+      { name: "Passwords", builtin: true, free: true, note: "Apple's built-in password manager with iCloud Keychain sync." },
+      { name: "1Password", url: "https://1password.com/", free: false, note: "Polished password manager for individuals and teams (subscription)." },
+      { name: "Proton Pass", url: "https://proton.me/pass/download", free: true, note: "End-to-end encrypted passwords with email aliases (paid tiers)." },
+      { name: "KeePassXC", url: "https://keepassxc.org/", free: true, note: "Open-source, offline password database." }
     ]
   },
   {

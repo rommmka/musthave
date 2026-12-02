@@ -7,6 +7,7 @@
   --accent: #d4541c;
   --free: #2f7d4f;
   --chip: #eee8de;
+  color-scheme: light;
 }
 :root[data-theme="dark"] {
   --bg: #161513;
@@ -17,6 +18,7 @@
   --accent: #ff8a4c;
   --free: #6fcf97;
   --chip: #26241f;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
@@ -46,14 +48,14 @@ h1 i { color: var(--accent); }
 .meta span { font-size: 12px; color: var(--muted); }
 
 .layout { max-width: 1240px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: 220px 1fr; gap: 56px; }
-aside { position: sticky; top: 0; align-self: start; padding: 36px 0; max-height: 100vh; overflow: auto; }
+aside { position: sticky; top: 0; align-self: start; padding: 36px 0; max-height: 100vh; overflow: auto; scrollbar-width: thin; }
 .search { width: 100%; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; outline: 0; }
 .search:focus { border-color: var(--ink); }
 .side-title { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 28px 0 10px; }
 .cats { list-style: none; }
 .cats button {
   width: 100%; text-align: left; font: inherit; background: none; border: 0; color: var(--muted); cursor: pointer;
-  padding: 6px 0; display: flex; justify-content: space-between;
+  padding: 4px 0; display: flex; justify-content: space-between;
 }
 .cats button:hover { color: var(--ink); }
 .cats button[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
