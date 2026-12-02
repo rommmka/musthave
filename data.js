@@ -1,114 +1,116 @@
-// Single source of truth for the app list, shared by all design variants.
+// Single source of truth for the app list.
 // free: true = free or has a significant free tier.
+// Links last checked: 2026-12-02.
 window.APPS = [
   {
-    name: "Arc Browser", category: "Browser", logo: "arc-browser.webp", url: "https://arc.net/download", free: true,
-    description: "A modern web browser with a unique user interface.",
+    name: "Arc Browser", category: "Browser", logo: "arc-browser.webp", url: "https://arc.net/", free: true,
+    description: "Browser with a sidebar of tabs and spaces. Still works, but no longer gets new features — its makers moved on to Dia.",
     alternatives: [
-      { name: "Safari", builtin: true, free: true, note: "Apple's default browser, optimized for macOS." },
+      { name: "Zen Browser", url: "https://zen-browser.app/", free: true, note: "Open-source, Firefox-based browser with Arc-style vertical tabs and workspaces." },
+      { name: "Safari", builtin: true, free: true, note: "Apple's default browser, fastest and most battery-friendly on macOS." },
       { name: "Google Chrome", url: "https://www.google.com/chrome/", free: true, note: "Popular, fast browser with a vast extension library." },
-      { name: "Mozilla Firefox", url: "https://www.mozilla.org/en-US/firefox/new/", free: true, note: "Open-source browser focused on privacy and customization." },
-      { name: "Brave Browser", url: "https://brave.com/download/", free: true, note: "Privacy-focused browser with built-in ad blocker." },
-      { name: "Orion Browser", url: "https://browser.kagi.com/", free: true, note: "Fast WebKit browser with focus on privacy and performance." }
+      { name: "Mozilla Firefox", url: "https://www.firefox.com/", free: true, note: "Open-source browser focused on privacy and customization." },
+      { name: "Brave Browser", url: "https://brave.com/download/", free: true, note: "Privacy-focused Chromium browser with built-in ad blocker." },
+      { name: "Orion Browser", url: "https://kagi.com/orion/", free: true, note: "Native WebKit browser by Kagi that supports Chrome and Firefox extensions." },
+      { name: "Dia", url: "https://www.diabrowser.com/", free: true, note: "AI-first browser from the team behind Arc." }
     ]
   },
   {
-    name: "Raycast", category: "Launcher", logo: "raycast.png", url: "https://raycast.com/download", free: true,
-    description: "An extendable application launcher and productivity tool.",
+    name: "Raycast", category: "Launcher", logo: "raycast.png", url: "https://www.raycast.com/", free: true,
+    description: "An extendable launcher with clipboard history, window management, snippets and hundreds of extensions.",
     alternatives: [
-      { name: "Alfred", url: "https://www.alfredapp.com/", free: true, note: "Powerful launcher with workflows and clipboard history (paid features)." },
+      { name: "Spotlight", builtin: true, free: true, note: "macOS's built-in launcher — much more capable since macOS Tahoe." },
+      { name: "Alfred", url: "https://www.alfredapp.com/", free: true, note: "Powerful launcher with workflows; Powerpack is paid." },
+      { name: "Sol", url: "https://sol.ospfranco.com/", free: true, note: "Fast, open-source launcher with minimal configuration." },
       { name: "LaunchBar", url: "https://obdev.at/products/launchbar/index.html", free: false, note: "Long-standing launcher with deep system integration (paid)." },
-      { name: "Spotlight", builtin: true, free: true, note: "macOS's built-in search and launcher tool." },
-      { name: "Ulauncher", url: "https://ulauncher.io/", free: true, note: "Extensible open-source launcher primarily for Linux, works on macOS." },
-      { name: "Albert", url: "https://albertlauncher.github.io/", free: true, note: "Agnostic open-source launcher inspired by Alfred/Spotlight." }
+      { name: "Quicksilver", url: "https://qsapp.com/", free: true, note: "Classic open-source launcher, still maintained." }
     ]
   },
   {
     name: "Maccy", category: "Clipboard", logo: "maccy.png", url: "https://maccy.app/", free: true,
-    description: "A lightweight clipboard manager.",
+    description: "A lightweight, keyboard-first clipboard manager. Free from GitHub or Homebrew, paid on the App Store.",
     alternatives: [
-      { name: "CopyClip", url: "https://apps.apple.com/us/app/copyclip-clipboard-history/id595165994", free: true, note: "Simple clipboard history manager available on the App Store." },
-      { name: "Flycut", url: "https://github.com/Flycut-App/Flycut", free: true, note: "Open-source clipboard manager based on Jumpcut." },
-      { name: "Paste", url: "https://pasteapp.io/", free: true, note: "Feature-rich clipboard manager with syncing (subscription)." },
-      { name: "Clipy", url: "https://clipy-app.com/", free: true, note: "Free clipboard extension app with snippet support." },
-      { name: "Yippy", url: "http://yippy.en.softonic.com/mac", free: true, note: "Clipboard manager focusing on speed and ease of use." }
+      { name: "Paste", url: "https://pasteapp.io/", free: false, note: "Feature-rich clipboard manager with iCloud sync (subscription)." },
+      { name: "Pastebot", url: "https://tapbots.com/pastebot/", free: false, note: "Polished clipboard manager with filters and sequential paste (paid)." },
+      { name: "Clipy", url: "https://clipy-app.com/", free: true, note: "Open-source clipboard extension with snippet support." },
+      { name: "Flycut", url: "https://github.com/TermiT/Flycut", free: true, note: "Simple open-source clipboard manager for developers." },
+      { name: "CopyClip", url: "https://apps.apple.com/us/app/copyclip-clipboard-history/id595191960", free: true, note: "Simple clipboard history in the menu bar, from the App Store." }
     ]
   },
   {
     name: "The Unarchiver", category: "Archives", logo: "unarchiver.png", url: "https://theunarchiver.com/", free: true,
-    description: "A versatile file archive extraction tool.",
+    description: "Opens almost any archive format: RAR, 7z, tar, ISO and many more.",
     alternatives: [
-      { name: "Keka", url: "https://www.keka.io/en/download", free: true, note: "Free file archiver with support for compression and extraction." },
-      { name: "StuffIt Expander", url: "https://my.smithmicro.com/stuffit-expander-mac.html", free: true, note: "Long-standing archive utility, primarily for .sitx files." },
-      { name: "BetterZip", url: "https://betterzip.com/", free: false, note: "Powerful archive manager with preview and encryption (paid)." },
-      { name: "Archive Utility", builtin: true, free: true, note: "macOS's built-in tool for handling common archive formats like .zip." },
-      { name: "Commander One", url: "https://mac.eltima.com/file-manager.html", free: false, note: "Dual-pane file manager with built-in archive handling (paid)." }
+      { name: "Keka", url: "https://www.keka.io/en/download", free: true, note: "Archiver that can also create 7z, zip and other archives (free download, paid on App Store)." },
+      { name: "Archive Utility", builtin: true, free: true, note: "macOS's built-in tool for zip and other common formats." },
+      { name: "PeaZip", url: "https://peazip.github.io/", free: true, note: "Open-source archiver supporting 200+ formats." },
+      { name: "BetterZip", url: "https://macitbetter.com/", free: false, note: "Archive manager with preview, editing and encryption (paid)." },
+      { name: "Archiver", url: "https://archiverapp.com/", free: false, note: "Friendly archiver that can split, convert and preview archives (paid)." }
     ]
   },
   {
     name: "HandBrake", category: "Video", logo: "handbrake.png", url: "https://handbrake.fr/downloads.php", free: true,
-    description: "An open-source video transcoder/converter.",
+    description: "An open-source video transcoder with presets for every device.",
     alternatives: [
-      { name: "FFmpeg", url: "https://ffmpeg.org/download.html", free: true, note: "Powerful command-line tool for multimedia processing." },
-      { name: "Shutter Encoder", url: "https://www.shutterencoder.com/", free: true, note: "Free professional video converter based on FFmpeg." },
-      { name: "Media Converter", url: "https://apps.apple.com/us/app/media-converter-video-to-mp3/id1199137088", free: true, note: "Simple App Store tool for basic media conversions." },
-      { name: "Adapter", url: "https://macroplant.com/adapter", free: true, note: "Free video, audio, and image converter with a simple interface." },
-      { name: "Any Video Converter", url: "https://www.any-video-converter.com/en/free-video-converter-ultimate/", free: true, note: "Freemium video converter with broad format support." }
+      { name: "FFmpeg", url: "https://ffmpeg.org/download.html", free: true, note: "Powerful command-line tool for any media processing." },
+      { name: "Shutter Encoder", url: "https://www.shutterencoder.com/", free: true, note: "Free professional converter built on FFmpeg." },
+      { name: "Smart Converter", url: "https://apps.apple.com/us/app/smart-converter/id447513724", free: true, note: "Drag-and-drop video converter from the App Store." },
+      { name: "Permute", url: "https://software.charliemonroe.net/permute/", free: false, note: "Native, easy media converter for video, audio and images (paid)." },
+      { name: "Compressor", url: "https://apps.apple.com/us/app/compressor/id424390742", free: false, note: "Apple's pro encoding tool, pairs with Final Cut Pro (paid)." }
     ]
   },
   {
-    name: "VLC Media Player", category: "Video", logo: "VLC.webp", url: "https://www.videolan.org/vlc/download.html", free: true,
-    description: "A free and open-source cross-platform multimedia player.",
+    name: "VLC Media Player", category: "Video", logo: "VLC.webp", url: "https://www.videolan.org/vlc/", free: true,
+    description: "A free and open-source player that plays practically any file.",
     alternatives: [
-      { name: "IINA", url: "https://iina.io/", free: true, note: "Modern, open-source media player designed for macOS." },
-      { name: "QuickTime Player", builtin: true, free: true, note: "Apple's default media player, good for common formats." },
-      { name: "MPV", url: "https://mpv.io/", free: true, note: "Minimalist, highly configurable command-line based media player." },
-      { name: "5KPlayer", url: "https://www.5kplayer.com/", free: true, note: "Free media player with AirPlay and DLNA streaming capabilities." },
-      { name: "Elmedia Player", url: "https://mac.eltima.com/media-player.html", free: true, note: "Versatile media player with streaming options (free/paid versions)." }
+      { name: "IINA", url: "https://iina.io/", free: true, note: "Modern, open-source player designed for macOS." },
+      { name: "QuickTime Player", builtin: true, free: true, note: "Apple's default player, good for common formats." },
+      { name: "mpv", url: "https://mpv.io/", free: true, note: "Minimalist, highly configurable player." },
+      { name: "Infuse", url: "https://firecore.com/infuse", free: true, note: "Beautiful player for local files and media servers (Pro is paid)." },
+      { name: "Elmedia Player", url: "https://mac.eltima.com/video-player.html", free: true, note: "Player with AirPlay and streaming options (free/paid versions)." }
     ]
   },
   {
     name: "AppCleaner", category: "System", logo: "appcleaner.webp", url: "https://freemacsoft.net/appcleaner/", free: true,
-    description: "A utility for thoroughly uninstalling applications.",
+    description: "Drag an app in to remove it together with its leftover files.",
     alternatives: [
-      { name: "CleanMyMac X", url: "https://macpaw.com/cleanmymac", free: false, note: "Comprehensive Mac cleaning and optimization suite (paid)." },
-      { name: "Hazel", url: "https://noodlesoft.com/", free: false, note: "Automation tool that can monitor folders and perform actions (paid)." },
-      { name: "Uninstaller", url: "https://uninstaller.dev/", free: true, note: "Free and open-source app uninstaller focused on simplicity." },
-      { name: "iTrash", url: "https://www.osxuninstaller.com/", free: false, note: "Dedicated uninstaller application (paid)." },
-      { name: "AppDelete", url: "http://www.reggieashworth.com/appdelete", free: false, note: "Simple drag-and-drop uninstaller (paid)." }
+      { name: "Pearcleaner", url: "https://github.com/alienator88/Pearcleaner", free: true, note: "Open-source uninstaller that also finds orphaned files." },
+      { name: "App Cleaner & Uninstaller", url: "https://nektony.com/mac-app-cleaner", free: true, note: "Uninstaller with extensions and startup items manager (Pro is paid)." },
+      { name: "TrashMe", url: "https://www.jibapps.com/apps/trashme3/", free: false, note: "Uninstaller and cleaner with orphan search (paid)." },
+      { name: "CleanMyMac", url: "https://macpaw.com/cleanmymac", free: false, note: "All-in-one Mac cleaning and maintenance suite (subscription)." },
+      { name: "Hazel", url: "https://www.noodlesoft.com/", free: false, note: "Folder automation; its App Sweep cleans up after deleted apps (paid)." }
     ]
   },
   {
     name: "Itsycal", category: "Menu Bar", logo: "itsycal.png", url: "https://www.mowglii.com/itsycal/", free: true,
     description: "A tiny menu bar calendar.",
     alternatives: [
-      { name: "Menu Calendar Clock", url: "https://apps.apple.com/us/app/menu-calendar-clock/id403309483", free: true, note: "App Store calendar widget for the menu bar." },
-      { name: "Day One", url: "https://dayoneapp.com/", free: true, note: "Journaling app that integrates calendar events (subscription)." },
-      { name: "Fantastical", url: "https://flexibits.com/fantastical", free: true, note: "Powerful calendar app with natural language input (subscription)." },
-      { name: "Calendar 366 II", url: "https://noteplan.app/calendar366ii", free: false, note: "Feature-rich menu bar calendar and planner (paid)." },
-      { name: "Date & Time", builtin: true, free: true, note: "macOS's built-in date and time display in the menu bar." }
+      { name: "Calendr", url: "https://github.com/pakerwreah/Calendr", free: true, note: "Open-source menu bar calendar with events and reminders." },
+      { name: "MeetingBar", url: "https://github.com/leits/MeetingBar", free: true, note: "Shows your next meeting and joins calls in one click." },
+      { name: "Dato", url: "https://sindresorhus.com/dato", free: false, note: "Menu bar calendar with world clocks and meeting links (paid)." },
+      { name: "Fantastical", url: "https://flexibits.com/fantastical", free: true, note: "Powerful calendar with natural-language input (premium is subscription)." },
+      { name: "Calendar", builtin: true, free: true, note: "Click the clock in the menu bar to see today's events in Notification Center." }
     ]
   },
   {
     name: "Hidden Bar", category: "Menu Bar", logo: "hiddenbar.jpg", url: "https://apps.apple.com/us/app/hidden-bar/id1452453066?mt=12", free: true,
-    description: "A utility to hide menu bar icons.",
+    description: "Hides menu bar icons you don't need to see all the time.",
     alternatives: [
-      { name: "Dozer", url: "https://github.com/Mortennn/Dozer", free: true, note: "Open-source alternative for hiding menu bar items." },
-      { name: "Vanilla", url: "https://matthewpalmer.co.uk/vanilla/", free: true, note: "Simple free app to hide menu bar icons (pro version available)." },
-      { name: "Bartender", url: "https://www.macbartender.com/", free: false, note: "Popular and feature-rich menu bar organizer (paid)." },
-      { name: "Mountain", url: "https://appgineers.de/mountain/", free: false, note: "Utility to manage mounted volumes from the menu bar (paid)." },
-      { name: "iStat Menus", url: "https://bjango.com/mac/istatmenus/", free: false, note: "System monitoring tool that lives in the menu bar (paid)." }
+      { name: "Ice", url: "https://github.com/jordanbaird/Ice", free: true, note: "Open-source menu bar manager with hidden sections and search." },
+      { name: "Bartender", url: "https://www.macbartender.com/", free: false, note: "The most feature-rich menu bar organizer (paid)." },
+      { name: "Barbee", url: "https://apps.apple.com/us/app/barbee-hide-menu-bar-items/id1548711022", free: true, note: "Simple menu bar hider from the App Store." }
     ]
   },
   {
-    name: "Notion", category: "Notes", logo: "notion.png", url: "https://www.notion.so/desktop", free: true,
-    description: "An all-in-one workspace for notes, tasks, wikis, and databases (free plan).",
+    name: "Notion", category: "Notes", logo: "notion.png", url: "https://www.notion.com/desktop", free: true,
+    description: "An all-in-one workspace for notes, tasks, wikis and databases (free plan).",
     alternatives: [
-      { name: "Obsidian", url: "https://obsidian.md/", free: true, note: "Powerful knowledge base that works on local Markdown files." },
-      { name: "Evernote", url: "https://evernote.com/download/", free: true, note: "Long-standing note-taking app with web clipper (subscription)." },
-      { name: "Google Keep", url: "https://keep.google.com/", free: true, note: "Simple, cross-platform note-taking app by Google." },
+      { name: "Obsidian", url: "https://obsidian.md/", free: true, note: "Powerful knowledge base on local Markdown files." },
+      { name: "Apple Notes", builtin: true, free: true, note: "Built-in notes with iCloud sync, folders, tags and checklists." },
+      { name: "Bear", url: "https://bear.app/", free: true, note: "Beautiful Markdown notes app for Apple devices (Pro is subscription)." },
+      { name: "Joplin", url: "https://joplinapp.org/", free: true, note: "Open-source notes and to-dos with end-to-end encrypted sync." },
       { name: "Microsoft OneNote", url: "https://www.microsoft.com/en-us/microsoft-365/onenote/digital-note-taking-app", free: true, note: "Freeform digital notebook from Microsoft." },
-      { name: "Joplin", url: "https://joplinapp.org/", free: true, note: "Open-source note-taking and to-do app with sync options." }
+      { name: "Evernote", url: "https://evernote.com/download", free: true, note: "Long-standing notes app with web clipper (limited free plan)." }
     ]
   },
   {
@@ -116,54 +118,53 @@ window.APPS = [
     description: "Dual-pane file manager with archive handling and remote connections (Free/Pro).",
     alternatives: [
       { name: "Finder", builtin: true, free: true, note: "macOS's default file manager." },
-      { name: "Path Finder", url: "https://cocoatech.com/", free: false, note: "Powerful, feature-rich Finder replacement (paid)." },
-      { name: "ForkLift", url: "https://binarynights.com/", free: false, note: "Advanced dual-pane file manager and file transfer client (paid)." },
-      { name: "Transmit", url: "https://panic.com/transmit/", free: false, note: "Excellent FTP/SFTP/Cloud client with local file management (paid)." },
+      { name: "ForkLift", url: "https://binarynights.com/", free: false, note: "Dual-pane file manager and file transfer client (paid)." },
+      { name: "Path Finder", url: "https://cocoatech.io/", free: false, note: "Feature-rich Finder replacement (paid)." },
+      { name: "Transmit", url: "https://panic.com/transmit/", free: false, note: "Excellent FTP/SFTP/cloud client (paid)." },
       { name: "Double Commander", url: "https://doublecmd.sourceforge.io/", free: true, note: "Free, cross-platform dual-pane file manager." }
     ]
   },
   {
-    name: "Pixea", category: "Images", logo: "pixea.png", url: "https://apps.apple.com/us/app/pixea/id1508983429", free: true,
+    name: "Pixea", category: "Images", logo: "pixea.png", url: "https://apps.apple.com/us/app/pixea/id1507782672", free: true,
     description: "Lightweight and fast image viewer from the App Store.",
     alternatives: [
-      { name: "Preview", builtin: true, free: true, note: "macOS's versatile built-in tool for viewing images and PDFs." },
-      { name: "XnView MP", url: "https://www.xnview.com/en/xnviewmp/", free: true, note: "Powerful free cross-platform image viewer, browser, and converter." },
-      { name: "qView", url: "https://interversehq.com/qview/", free: true, note: "Minimalist, fast, and free image viewer." },
-      { name: "ApolloOne", url: "https://apps.apple.com/us/app/apolloone-raw-powerhouse/id1044484650", free: true, note: "Fast RAW & photo viewer optimized for performance (Free/Paid)." },
-      { name: "Photomator", url: "https://photomator.com/", free: false, note: "Advanced photo editor with file browsing capabilities (paid)." }
+      { name: "Preview", builtin: true, free: true, note: "macOS's built-in viewer for images and PDFs." },
+      { name: "XnView MP", url: "https://www.xnview.com/en/xnviewmp/", free: true, note: "Free image viewer, browser and batch converter (free for personal use)." },
+      { name: "qView", url: "https://interversehq.com/qview/", free: true, note: "Minimalist, fast, open-source image viewer." },
+      { name: "ApolloOne", url: "https://apps.apple.com/us/app/apolloone-photo-video-viewer/id1044484672", free: true, note: "Fast RAW, photo and video viewer (Free/Paid)." },
+      { name: "Photomator", url: "https://www.pixelmator.com/photomator/", free: false, note: "Photo editor with library browsing, now part of Apple (subscription)." }
     ]
   },
   {
     name: "Shottr", category: "Screenshots", logo: "shottr.jpg", url: "https://shottr.cc/", free: true,
-    description: "Fast, free screenshot tool with annotation, scrolling capture, and OCR.",
+    description: "Fast screenshot tool with annotation, scrolling capture and OCR.",
     alternatives: [
-      { name: "Screenshot Utility", builtin: true, free: true, note: "Cmd+Shift+3/4/5 – built-in options for basic captures." },
-      { name: "CleanShot X", url: "https://cleanshot.com/", free: false, note: "Feature-rich screenshot & screen recording tool (paid)." },
-      { name: "Snagit", url: "https://www.techsmith.com/screen-capture.html", free: false, note: "Screen capture and recording software with editor (paid)." },
-      { name: "Skitch", url: "https://evernote.com/products/skitch", free: true, note: "Simple screenshot annotation tool (less actively developed)." },
-      { name: "Monosnap", url: "https://monosnap.com/", free: true, note: "Screenshot tool with cloud integration (Free/Paid)." }
+      { name: "Screenshot", builtin: true, free: true, note: "Cmd+Shift+3/4/5 — built-in capture and screen recording." },
+      { name: "CleanShot X", url: "https://cleanshot.com/", free: false, note: "Feature-rich screenshot and screen recording tool (paid)." },
+      { name: "Flameshot", url: "https://flameshot.org/", free: true, note: "Open-source screenshot tool with in-place annotation." },
+      { name: "Monosnap", url: "https://monosnap.ai/", free: true, note: "Screenshots and recordings with cloud upload (Free/Paid)." },
+      { name: "Snagit", url: "https://www.techsmith.com/snagit/", free: false, note: "Screen capture and recording with a powerful editor (paid)." }
     ]
   },
   {
     name: "Visual Studio Code", category: "Code", logo: "vscode.png", url: "https://code.visualstudio.com/", free: true,
-    description: "A popular, free, and highly extensible code editor.",
+    description: "A popular, free and highly extensible code editor.",
     alternatives: [
-      { name: "IntelliJ IDEA Community", url: "https://www.jetbrains.com/idea/", free: true, note: "Powerful Java IDE, Community edition is free." },
-      { name: "Sublime Text", url: "https://www.sublimetext.com/", free: false, note: "Fast, sophisticated text editor (paid)." },
-      { name: "Zed", url: "https://zed.dev/", free: true, note: "High-performance, multiplayer code editor." },
+      { name: "Zed", url: "https://zed.dev/", free: true, note: "High-performance, open-source editor with AI and collaboration." },
+      { name: "Cursor", url: "https://cursor.com/", free: true, note: "AI-first editor based on VS Code (Pro is subscription)." },
+      { name: "Sublime Text", url: "https://www.sublimetext.com/", free: false, note: "Fast, sophisticated text editor (paid, unlimited evaluation)." },
       { name: "Nova", url: "https://nova.app/", free: false, note: "Native Mac code editor by Panic (paid)." },
-      { name: "Vim", url: "https://www.vim.org/", free: true, note: "Highly configurable terminal-based text editor." }
+      { name: "Neovim", url: "https://neovim.io/", free: true, note: "Modern, extensible Vim for the terminal." }
     ]
   },
   {
     name: "Transmission", category: "Torrents", logo: "transmission.png", url: "https://transmissionbt.com/", free: true,
-    description: "Simple, free, open-source BitTorrent client known for its native Mac feel.",
+    description: "Simple, open-source BitTorrent client with a native Mac feel.",
     alternatives: [
-      { name: "qBittorrent", url: "https://www.qbittorrent.org/", free: true, note: "Free, open-source client with built-in search and web UI." },
-      { name: "Deluge", url: "https://deluge-torrent.org/", free: true, note: "Free, open-source, highly customizable client-server model." },
-      { name: "WebTorrent Desktop", url: "https://webtorrent.io/desktop/", free: true, note: "Free client focused on streaming torrents instantly." },
-      { name: "Folx", url: "https://mac.eltima.com/torrent-client.html", free: true, note: "Download manager with torrent support (Free/Pro)." },
-      { name: "libtorrent", url: "https://libtorrent.org/", free: true, note: "The underlying C++ library used by many clients (for developers)." }
+      { name: "qBittorrent", url: "https://www.qbittorrent.org/", free: true, note: "Open-source client with built-in search and web UI." },
+      { name: "WebTorrent Desktop", url: "https://webtorrent.io/desktop/", free: true, note: "Streams torrents instantly while downloading." },
+      { name: "BiglyBT", url: "https://www.biglybt.com/", free: true, note: "Feature-packed open-source client, no ads." },
+      { name: "Folx", url: "https://mac.eltima.com/torrent-client.html", free: true, note: "Download manager with torrent support (Free/Pro)." }
     ]
   }
 ];
