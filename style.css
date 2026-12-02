@@ -57,7 +57,7 @@ aside { position: sticky; top: 0; align-self: start; padding: 36px 0; max-height
 }
 .cats button:hover { color: var(--ink); }
 .cats button[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
-.cats button[aria-pressed="true"]::before { content: "→ "; color: var(--accent); }
+.cats button[aria-pressed="true"] span::before { content: "→ "; color: var(--accent); }
 .cats small { color: var(--muted); font-weight: 400; }
 .free-filter { display: flex; align-items: center; gap: 8px; color: var(--muted); cursor: pointer; margin-top: 6px; }
 .free-filter input { accent-color: var(--free); width: 16px; height: 16px; }

@@ -21,7 +21,7 @@
   const counts = apps.reduce((m, a) => (m[a.category] = (m[a.category] || 0) + 1, m), {});
   const cats = document.getElementById('cats');
   cats.innerHTML = [['All', apps.length], ...Object.entries(counts)]
-    .map(([c, n]) => `<li><button aria-pressed="${c === 'All'}" data-cat="${esc(c)}">${esc(c)} <small>${n}</small></button></li>`).join('');
+    .map(([c, n]) => `<li><button aria-pressed="${c === 'All'}" data-cat="${esc(c)}"><span>${esc(c)}</span> <small>${n}</small></button></li>`).join('');
   cats.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     state.cat = b.dataset.cat;
