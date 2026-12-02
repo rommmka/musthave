@@ -3,15 +3,15 @@
 // Links last checked: 2026-12-02.
 window.APPS = [
   {
-    name: "Arc Browser", category: "Browser", logo: "arc-browser.webp", url: "https://arc.net/", free: true,
-    description: "Browser with a sidebar of tabs and spaces. Still works, but no longer gets new features — its makers moved on to Dia.",
+    name: "Zen Browser", category: "Browser", logo: "zen.png", url: "https://zen-browser.app/", free: true,
+    description: "Open-source, Firefox-based browser with vertical tabs, workspaces and split view — calm, fast and private.",
     alternatives: [
-      { name: "Zen Browser", url: "https://zen-browser.app/", free: true, note: "Open-source, Firefox-based browser with Arc-style vertical tabs and workspaces." },
       { name: "Safari", builtin: true, free: true, note: "Apple's default browser, fastest and most battery-friendly on macOS." },
       { name: "Google Chrome", url: "https://www.google.com/chrome/", free: true, note: "Popular, fast browser with a vast extension library." },
       { name: "Mozilla Firefox", url: "https://www.firefox.com/", free: true, note: "Open-source browser focused on privacy and customization." },
       { name: "Brave Browser", url: "https://brave.com/download/", free: true, note: "Privacy-focused Chromium browser with built-in ad blocker." },
       { name: "Orion Browser", url: "https://kagi.com/orion/", free: true, note: "Native WebKit browser by Kagi that supports Chrome and Firefox extensions." },
+      { name: "Arc Browser", url: "https://arc.net/", free: true, note: "Pioneered the sidebar-tabs layout; still works but no longer gets new features." },
       { name: "Dia", url: "https://www.diabrowser.com/", free: true, note: "AI-first browser from the team behind Arc." }
     ]
   },
