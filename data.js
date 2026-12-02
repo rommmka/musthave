@@ -103,6 +103,16 @@ window.APPS = [
     ]
   },
   {
+    name: "KeepingYouAwake", category: "Keep Awake", logo: "keepingyouawake.svg", url: "https://keepingyouawake.app/", free: true,
+    description: "One click in the menu bar keeps your Mac from sleeping — for a set time or until the battery runs low.",
+    alternatives: [
+      { name: "caffeinate", builtin: true, free: true, note: "Built-in Terminal command: run caffeinate -d to keep the display awake." },
+      { name: "Amphetamine", url: "https://apps.apple.com/us/app/amphetamine/id937984704", free: true, note: "Powerful triggers for apps, Wi-Fi, displays and more (not updated since 2023)." },
+      { name: "Lungo", url: "https://sindresorhus.com/lungo", free: false, note: "Minimal, polished keep-awake app by Sindre Sorhus (paid)." },
+      { name: "Caffeinated", url: "https://apps.apple.com/us/app/caffeinated-anti-sleep-app/id1362171212", free: false, note: "Anti-sleep app with timers and keyboard shortcuts (paid)." }
+    ]
+  },
+  {
     name: "Itsycal", category: "Menu Bar", logo: "itsycal.png", url: "https://www.mowglii.com/itsycal/", free: true,
     description: "A tiny menu bar calendar.",
     alternatives: [
